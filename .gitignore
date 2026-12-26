@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database & generated exports
+careercraft.db*
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.docx
+test_outputs/
+*.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db
